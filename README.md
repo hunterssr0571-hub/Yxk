@@ -2,7 +2,7 @@
 
 一个本地运行的“冲突/地缘政治事件”资讯聚合与 AI 自动摘要系统：后端定时从 **GDELT Events** 与 **Reddit** 拉取最新条目，去重与过滤后交给 LLM 打分/分级/摘要，并通过 SSE 推送到前端列表；当评分较高时触发系统通知。
 
-> 这仓库名字叫 `conflict-news-monitor`，但你旧 README 还在写“Finance + wallstreetbets”…醒醒，你现在盯的是冲突事件，不是炒股群。
+
 
 ## 功能特性
 
